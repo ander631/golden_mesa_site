@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Golden Mesa Strategies - Confidential Business Valuation</title>
+    <!-- Load Tailwind CSS --><script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Inter font for a modern, professional, and trustworthy feel (serif) */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap');
+        body {
+            font-family: 'Merriweather', serif;
+            background-color: #1A1A1A; /* Very dark charcoal background */
+            color: #E0E0E0; /* Light gray text for contrast */
+        }
+        /* Custom Gold Color Palette */
+        .text-gold-mesa { color: #A37D3C; }
+        .bg-gold-mesa { background-color: #A37D3C; }
+        .border-gold-mesa { border-color: #A37D3C; }
+        .text-navy-mesa { color: #0F172A; } /* Retaining for any specific darker elements if needed, but primary text will be light */
+
+        /* Main content card background */
+        #main-card {
+            background-color: #2C2C2C; /* Slightly lighter dark gray for the card */
+        }
+        
+        /* Ensure the iframe scales well and fits the container */
+        #google-form-embed-container iframe {
+            width: 100%;
+            border-radius: 0.5rem;
+            min-height: 1200px; /* Set a substantial minimum height for the long form */
+            margin-top: 1.5rem;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.3), 0 4px 6px -2px rgba(0, 0, 0, 0.15); /* Darker shadow for dark theme */
+        }
+
+        /* Adjusting text color for specific elements for better contrast on dark background */
+        .text-gray-700 { color: #D1D5DB; } /* Lighter gray for secondary text */
+        .text-gray-600 { color: #A0A0A0; } /* Even lighter for less emphasis */
+        .text-gray-400 { color: #707070; } /* For fine print */
+
+        /* Responsive adjustments for the layout */
+        @media (min-width: 768px) {
+            #main-card {
+                max-width: 6xl; /* Larger card on desktop */
+            }
+        }
+    </style>
+</head>
+<body class="min-h-screen flex items-start md:items-center justify-center p-4 md:p-12">
+
+    <div id="main-card" class="w-full max-w-6xl bg-white shadow-2xl rounded-2xl overflow-hidden">
+        
+        <!-- Header Section - Branding and Main Pitch - NOW CENTERED --><div class="p-6 md:p-10 bg-2C2C2C border-b-4 border-gold-mesa text-center">
+            <div class="mb-6 flex justify-center">
+                <!-- Golden Mesa Strategies Logo - NOW USING THE CORRECT DIRECT IMAGE LINK -->
+                <img src="https://i.imgur.com/evO4eSN.png" 
+                     alt="Golden Mesa Strategies Logo" 
+                     class="h-100 md:h-120 w-auto mx-auto">
+            </div>
+            <h1 class="text-5xl font-extrabold text-white mt-8 mb-4">
+                How much is your business worth?
+            </h1>
+            <p class="text-xl text-gray-200 max-w-4xl mx-auto">
+                Get your free valuation range report showing what your business is worth — fast, confidential, based on what buyers are actually paying.
+            </p>
+            <!-- Centering the key features and adjusting margin for centered text -->
+            <div class="mt-6 flex items-center justify-center space-x-4 text-gray-400">
+                <span class="flex items-center text-lg">
+                    <!-- Lock Icon for Confidentiality - Increased to w-8 h-8 -->
+                    <svg class="w-8 h-8 mr-2 text-gold-mesa" fill="currentColor" viewBox="0 0 20 20">
+                        <path fill-rule="evenodd" d="M5 9V7a5 5 0 0110 0v2h2a2 2 0 012 2v5a2 2 0 01-2 2H5a2 2 0 01-2-2v-5a2 2 0 012-2h2zm8-2v2H7V7a3 3 0 016 0z" clip-rule="evenodd"/>
+                    </svg>
+                    Confidential
+                </span>
+                <span class="flex items-center text-lg">
+                    <!-- 24-Hour Report Icon - Increased to w-8 h-8 -->
+                    <svg class="w-8 h-8 mr-2 text-gold-mesa" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-12a1 1 0 10-2 0v4a1 1 0 00.293.707l2.828 2.829a1 1 0 101.414-1.415L11 9.586V6z" clip-rule="evenodd"></path></svg>
+                    24-Hour Report
+                </span>
+                <span class="flex items-center text-lg">
+                    <!-- Data-Backed Icon - Increased to w-8 h-8 -->
+                    <svg class="w-8 h-8 mr-2 text-gold-mesa" fill="currentColor" viewBox="0 0 20 20"><path d="M7 3a1 1 0 000 2h6a1 1 0 100-2H7zM5 7a1 1 0 011-1h8a1 1 0 110 2H6a1 1 0 01-1-1zm0 3a1 1 0 011-1h8a1 1 0 110 2H6a1 1 0 01-1-1zm0 3a1 1 0 011-1h8a1 1 0 110 2H6a1 1 0 01-1-1z"></path></svg>
+                    Data-Backed
+                </span>
+            </div>
+        </div>
+
+        <!-- Form Section - Google Form Embedded --><div class="p-6 md:p-10">
+            <h3 class="text-2xl font-semibold text-white mb-6 border-b pb-4 border-gray-600">
+                Provide the Details on Your Business
+            </h3>
+            
+            <div id="google-form-embed-container" class="shadow-xl rounded-xl overflow-hidden">
+                <!-- Google Form Iframe --><iframe 
+                    src="https://docs.google.com/forms/d/e/1FAIpQLSf7AzCEcBlnAj0Hhm26ZLYEMl6P263BNNUCj0Wb2Zsyi8klhg/viewform?embedded=true" 
+                    frameborder="0" 
+                    marginheight="0" 
+                    marginwidth="0">
+                    Loading…
+                </iframe>
+            </div>
+
+            <!-- Footer Note / CTA Reminder --><div class="mt-8 pt-4 border-t border-gray-700 text-center">
+                <p class="text-lg font-semibold text-white">
+                    What Happens Next?
+                </p>
+                <p class="text-gray-400 mt-1">
+                    You’ll receive a confidential business valuation range report in your inbox within 24 hours. This report is 100% free and confidential.
+                </p>
+                <p class="text-sm text-gray-500 mt-2">
+                    Golden Mesa Strategies — Expertise in Accelerated Business Exits.
+                </p>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
